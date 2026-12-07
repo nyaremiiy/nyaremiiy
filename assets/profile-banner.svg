@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="282" viewBox="0 0 1200 282" role="img" aria-labelledby="title desc">
+  <title id="title">Nazar Yaremiiy — Software Engineer</title>
+  <desc id="desc">A dark, minimal developer banner with soft violet accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#181226"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C5CFC"/><stop offset="1" stop-color="#BC9CFF"/>
+    </linearGradient>
+    <pattern id="grid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#A78BFA" stroke-opacity=".105" stroke-width=".8"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="round"><rect width="1200" height="282" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="282" fill="url(#bg)"/>
+    <rect x="780" width="420" height="282" fill="url(#grid)"/>
+    <ellipse cx="1007" cy="138" rx="280" ry="215" fill="url(#glow)"/>
+    <path d="M0 0H1200" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M0 281.5H1200" stroke="#302943"/>
+    <g transform="translate(64 52)" font-family="monospace">
+      <text x="0" y="20" fill="#A78BFA" font-size="20" font-weight="600">{ <tspan fill="#B7B3C8">nazar.yaremiiy</tspan> }</text>
+      <text x="0" y="91" fill="#F5F2FF" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700" letter-spacing="-1.8">Nazar Yaremiiy</text>
+      <text x="2" y="129" fill="#C8B5FF" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Software Engineer</text>
+      <text x="2" y="167" fill="#A8A3B5" font-family="Arial, Helvetica, sans-serif" font-size="19">Full-stack development  /  ERP solutions  /  DevOps</text>
+    </g>
+    <g transform="translate(974 140)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle r="83" stroke="#A78BFA" stroke-opacity=".14"/>
+      <circle r="62" stroke="#A78BFA" stroke-opacity=".24" stroke-dasharray="3 7"/>
+      <path d="M-24-36L-48 0-24 36M24-36L48 0 24 36" stroke="url(#accent)" stroke-width="4.5"/>
+      <path d="M10-31L-10 31" stroke="#D8CBFF" stroke-width="4.5"/>
+      <circle cx="0" cy="-83" r="3.5" fill="#A78BFA"/>
+      <circle cx="83" cy="0" r="3.5" fill="#A78BFA"/>
+      <circle cx="0" cy="83" r="3.5" fill="#A78BFA"/>
+      <circle cx="-83" cy="0" r="3.5" fill="#A78BFA"/>
+    </g>
+  </g>
+</svg>
